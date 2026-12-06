@@ -1,0 +1,5 @@
+LIBRARY vk_depth_shim
+EXPORTS
+    vkNegotiateLoaderLayerInterfaceVersion
+    vkGetInstanceProcAddr
+    vkGetDeviceProcAddr

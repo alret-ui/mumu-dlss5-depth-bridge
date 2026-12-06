@@ -1,0 +1,41 @@
+# build outputs / binaries (never commit)
+*.dll
+*.exe
+*.o
+*.obj
+*.pdb
+*.addon*
+build/
+build-*/
+
+# local evidence / media / large assets (never commit)
+evidence/
+_stage/
+assets/
+archive/
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.webp
+*.zip
+*.7z
+*.tar.gz
+
+# DSH / session / credentials (never commit)
+.credentials*
+*.jsonl.zstd
+/sessions/
+/attachments/
+
+# Python / IDE / OS
+__pycache__/
+*.pyc
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

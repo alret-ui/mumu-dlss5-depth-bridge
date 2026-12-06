@@ -1,0 +1,17 @@
+{
+    "file_format_version": "1.2.0",
+    "layer": {
+        "name": "VK_LAYER_renderdoc_depth_shim_m0",
+        "type": "GLOBAL",
+        "library_path": "__DLL_PATH__",
+        "api_version": "1.3.268",
+        "implementation_version": "1",
+        "description": "M0 host Vulkan depth probe (log only, no behavior change)",
+        "functions": {
+            "vkNegotiateLoaderLayerInterfaceVersion": "vkNegotiateLoaderLayerInterfaceVersion"
+        },
+        "disable_environment": {
+            "DISABLE_VK_LAYER_renderdoc_depth_shim_m0": "1"
+        }
+    }
+}

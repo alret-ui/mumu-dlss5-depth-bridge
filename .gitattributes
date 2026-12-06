@@ -1,0 +1,16 @@
+# git attributes
+* text=auto
+
+*.md        text eol=lf
+*.py        text eol=lf
+*.ps1       text eol=lf
+*.c         text eol=lf
+*.cpp       text eol=lf
+*.h         text eol=lf
+*.json      text eol=lf
+*.ini       text eol=lf
+*.cfg       text eol=lf
+
+# PNG/zip should never be committed; if they ever are, keep binary
+*.png       binary
+*.zip       binary
